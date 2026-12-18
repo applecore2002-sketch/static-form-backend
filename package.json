@@ -1,0 +1,43 @@
+{
+  "name": "static-form-backend",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI that creates a hosted static-site form endpoint (email + native Slack/Discord/n8n webhooks + honeypot) via LocaFact Forms.",
+  "keywords": [
+    "static-site-form",
+    "contact-form",
+    "form-backend",
+    "formspree-alternative",
+    "web3forms-alternative",
+    "html-form-to-email",
+    "nextjs",
+    "astro",
+    "hugo"
+  ],
+  "license": "MIT",
+  "author": "applecore2002-sketch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/applecore2002-sketch/static-form-backend.git"
+  },
+  "homepage": "https://locafact.com/2",
+  "bugs": {
+    "url": "https://github.com/applecore2002-sketch/static-form-backend/issues"
+  },
+  "type": "module",
+  "bin": {
+    "static-form-backend": "./index.mjs"
+  },
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {}
+}
